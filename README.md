@@ -9,6 +9,8 @@ Paniki Bawah, Tamansari B2 No. 1, Mapanget, Kota Manado):
 | C4.5 Kelarisan | C4.5 (gain ratio) | Memprediksi kelarisan produk (Laris/Sedang/Kurang) per momen |
 | Naive Bayes Pesanan | Naive Bayes | Memprediksi peluang pesanan katering batal |
 
+**Aplikasi online:** https://spk-lucys-cake.streamlit.app (tanpa login, langsung bisa dipakai)
+
 Desain sistem (Context Diagram, DFD Level 1, ERD) ada di [docs/ERD_DFD.md](docs/ERD_DFD.md).
 
 ## Struktur file
